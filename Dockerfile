@@ -5,7 +5,7 @@
 
 # Builder stages run on the build machine's platform and cross-compile, so a
 # multi-arch build needs no emulation.
-FROM --platform=$BUILDPLATFORM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS web
+FROM --platform=$BUILDPLATFORM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS web
 WORKDIR /src/web
 # Dependencies first, so source edits reuse the cached npm ci layer.
 COPY web/package.json web/package-lock.json ./
